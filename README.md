@@ -27,15 +27,21 @@
 
 Rent My Ride is built with React, Redux Toolkit and Tailwind CSS. ebioro uses React, Ionic, NestJS and PostgreSQL.
 
-## What I work with
+## Tech stack
 
-| Area | Tools |
-| --- | --- |
-| **Frontend** | React, Next.js, TypeScript, Tailwind CSS |
-| **Backend** | Node.js, Express, NestJS, FastAPI, REST, tRPC |
-| **AI and LLM** | Agents and tool use, MCP, structured output, evaluation, OpenAI, Claude, Gemini |
-| **Data and messaging** | PostgreSQL, MongoDB, Redis, Prisma, BullMQ |
-| **Cloud and delivery** | AWS, Docker, GitHub Actions |
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack. Frontend: React, Next.js, TypeScript, Tailwind CSS, React Native. Backend: Node.js, Express, NestJS, Python, FastAPI, tRPC. AI and LLM: Claude, OpenAI, Gemini, MCP, tool use, evals. Data: PostgreSQL, MongoDB, Redis, Prisma, BullMQ. Cloud: AWS, Docker, GitHub Actions.">
+
+<details>
+<summary><b>Full list as text</b></summary>
+<br>
+
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, React Native, Ionic
+- **Backend:** Node.js, Express, NestJS, Python, FastAPI, REST, tRPC
+- **AI and LLM:** agents and tool use, MCP, structured output, evaluation, Claude, OpenAI, Gemini, Whisper
+- **Data and messaging:** PostgreSQL, MongoDB, Redis, Prisma, BullMQ
+- **Cloud and delivery:** AWS, Docker, GitHub Actions
+
+</details>
 
 For a full Next.js codebase, see [PROTO](https://github.com/codebudy5247/PROTO), a store with tRPC, Prisma and Razorpay payments.
 
