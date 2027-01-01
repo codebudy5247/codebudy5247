@@ -23,6 +23,8 @@
 <p>
 <a href="https://www.rentmyride.ae/"><img src="assets/rent-my-ride.svg" width="49%" alt="Rent My Ride, a luxury car rental marketplace in Dubai"></a>
 <a href="https://ebioro.com/en/"><img src="assets/ebioro.svg" width="49%" alt="ebioro, money transfer and multi-currency wallets"></a>
+<a href="https://twistbooth.com/"><img src="assets/twistbooth.svg" width="49%" alt="Twistbooth, AI photo and video styles from your own photo"></a>
+<a href="https://alivepilot.com/"><img src="assets/alivepilot.svg" width="49%" alt="AlivePilot, Instagram DMs triggered by comment keywords"></a>
 </p>
 
 Rent My Ride is built with React, Redux Toolkit and Tailwind CSS. ebioro uses React, Ionic, NestJS and PostgreSQL.
