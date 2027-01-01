@@ -1,70 +1,42 @@
-# Aditya Shekhar
+<p>
+<a href="https://www.linkedin.com/in/aditya-shekhar-937974166"><img src="assets/hero.svg" width="100%" align="top" alt="Aditya Shekhar, Full Stack / AI Engineer. I build web products and LLM systems with checks in the path: approval before an agent acts, validation before output ships, and one winner when two requests race."></a><a href="https://github.com/codebudy5247/macpulse"><img src="assets/macpulse.svg" width="100%" align="top" alt="macpulse: Mac monitoring, with an assistant that asks before it acts. You ask, Claude picks a tool, you approve, the tool runs. With no answer, the action is declined."></a><a href="https://github.com/codebudy5247/content-studio"><img src="assets/content-studio.svg" width="100%" align="top" alt="content-studio: a research-to-post pipeline that rejects missing or unknown citations. Research, draft, citation check with one retry, your review, then saved to Notion."></a><a href="https://github.com/codebudy5247/ai-interview-coach"><img src="assets/ai-interview-coach.svg" width="100%" align="top" alt="ai-interview-coach: spoken interview practice with scored feedback. Local Whisper transcription, then Azure OpenAI, with Gemini as the fallback."></a><a href="https://github.com/codebudy5247/event-booking-api"><img src="assets/event-booking-api.svg" width="100%" align="top" alt="event-booking-api: ticket booking that cannot oversell. Two requests reach one atomic check; one is booked and the other is told it is sold out."></a>
+</p>
 
-**Full Stack / AI Engineer** · India · Open to work
+**Open to full stack and AI engineering roles.** Reach me by [email](mailto:a.shekhar5247@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/aditya-shekhar-937974166). Select any project above to open its code.
 
-I have been building web and mobile products since 2021, mostly with React, Next.js, Node.js and TypeScript. My recent work is LLM systems in Python and Node: agents that need approval before they act, pipelines with checked output, and evaluation of model responses.
+<details>
+<summary><b>How the four projects work</b></summary>
+<br>
 
-[LinkedIn](https://www.linkedin.com/in/aditya-shekhar-937974166) · [Email](mailto:a.shekhar5247@gmail.com)
+**[macpulse](https://github.com/codebudy5247/macpulse):** the assistant's tools run on an MCP server over stdio. Actions that change the system need approval over a Unix socket. Alerts use hold times, hysteresis and cooldowns to avoid repeats.
 
----
+**[content-studio](https://github.com/codebudy5247/content-studio):** each step is a separate model session with its own tool allowlist, JSON schema and cost limit. The server checks citations and feeds any error back for one retry. A semaphore caps concurrent sessions.
 
-## Selected projects
+**[ai-interview-coach](https://github.com/codebudy5247/ai-interview-coach):** retries follow the wait time the API asks for before switching provider. An evaluation script scores feedback for accuracy, actionability and hallucination on a 24-case dataset.
 
-### [macpulse](https://github.com/codebudy5247/macpulse)
-macOS monitoring with a terminal dashboard, a menu-bar app, threshold alerts and a voice-driven agent.
+**[event-booking-api](https://github.com/codebudy5247/event-booking-api):** one atomic MongoDB update checks availability and reserves tickets, which are released if the booking then fails. Notifications run in a separate BullMQ worker. Email delivery is stubbed.
 
-- The agent's tools run on an MCP server over stdio. Actions that change the system need approval, sent over a Unix socket, and are declined if nobody answers.
-- Alerts fire only after a condition has held for a set time, then use hysteresis and a cooldown to avoid repeat notifications.
-- Wake-word detection runs on the device.
-
-`Node.js` `Swift` `Python` `MCP` `Claude API`
-
-### [content-studio](https://github.com/codebudy5247/content-studio)
-A research-to-post pipeline in which each post has to cite sources fetched during the run.
-
-- Each step is a separate model session with its own tool allowlist, JSON schema and cost limit.
-- The server checks citations. A post that cites an unknown source is rejected, and the error is fed back for one retry.
-- A backend semaphore caps concurrent sessions, and progress streams to the UI over SSE.
-
-`Python` `FastAPI` `React` `TypeScript` `Claude Agent SDK`
-
-### [ai-interview-coach](https://github.com/codebudy5247/ai-interview-coach)
-Records a spoken interview answer, transcribes it locally and returns structured feedback.
-
-- Azure OpenAI is the primary provider and Gemini the fallback. Retries follow the wait time the API asks for.
-- An evaluation script uses a model as judge to score feedback for accuracy, actionability and hallucination, with a 24-case dataset.
-- Transcription uses Whisper on the local machine.
-
-`Python` `FastAPI` `React` `Whisper` `Azure OpenAI` `Gemini`
-
-### [event-booking-api](https://github.com/codebudy5247/event-booking-api)
-A REST API for events and ticket booking, built to avoid overselling.
-
-- One atomic MongoDB update checks availability and reserves tickets. They are released if the booking then fails.
-- Notification jobs run in a separate BullMQ worker with exponential backoff and graceful shutdown. Email delivery is stubbed.
-
-`Node.js` `TypeScript` `Express` `MongoDB` `Redis` `BullMQ` `Docker`
-
-**Also:** [PROTO](https://github.com/codebudy5247/PROTO), a Next.js store with tRPC, Prisma and PostgreSQL. Razorpay payment signatures are verified on the server.
+</details>
 
 ## Client work
 
-- **[Rent My Ride](https://www.rentmyride.ae/):** luxury car rental marketplace in Dubai. React, Redux Toolkit, Tailwind CSS.
-- **[ebioro](https://ebioro.com/en/):** fiat and crypto wallets with international transfers. React, Ionic, NestJS, PostgreSQL.
+<p>
+<a href="https://www.rentmyride.ae/"><img src="assets/rent-my-ride.svg" width="49%" alt="Rent My Ride, a luxury car rental marketplace in Dubai"></a>
+<a href="https://ebioro.com/en/"><img src="assets/ebioro.svg" width="49%" alt="ebioro, money transfer and multi-currency wallets"></a>
+</p>
 
-## Technical focus
+Rent My Ride is built with React, Redux Toolkit and Tailwind CSS. ebioro uses React, Ionic, NestJS and PostgreSQL.
+
+## What I work with
 
 | Area | Tools |
 | --- | --- |
-| Frontend | React, Next.js, TypeScript, Tailwind CSS |
-| Backend | Node.js, Express, NestJS, FastAPI, REST, tRPC |
-| AI / LLM | Agents and tool use, MCP, structured output, evaluation, OpenAI, Claude, Gemini |
-| Data and messaging | PostgreSQL, MongoDB, Redis, Prisma, BullMQ |
-| Cloud and delivery | AWS, Docker, GitHub Actions |
+| **Frontend** | React, Next.js, TypeScript, Tailwind CSS |
+| **Backend** | Node.js, Express, NestJS, FastAPI, REST, tRPC |
+| **AI and LLM** | Agents and tool use, MCP, structured output, evaluation, OpenAI, Claude, Gemini |
+| **Data and messaging** | PostgreSQL, MongoDB, Redis, Prisma, BullMQ |
+| **Cloud and delivery** | AWS, Docker, GitHub Actions |
 
-## Activity
+For a full Next.js codebase, see [PROTO](https://github.com/codebudy5247/PROTO), a store with tRPC, Prisma and Razorpay payments.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=codebudy5247&theme=github-dark-blue&hide_border=true">
-  <img alt="GitHub contribution summary for codebudy5247" src="https://streak-stats.demolab.com/?user=codebudy5247&hide_border=true">
-</picture>
+<img src="https://streak-stats.demolab.com/?user=codebudy5247&background=14323F&border=14323F&stroke=2C5363&ring=F4B63F&fire=F4B63F&currStreakNum=EAF2F3&sideNums=EAF2F3&currStreakLabel=F4B63F&sideLabels=EAF2F3&dates=A9C2C9&border_radius=0&card_width=840" width="100%" alt="GitHub contributions, current streak and longest streak for codebudy5247">
