@@ -1,19 +1,70 @@
-# 💫 About Me:
- Hi there 👋, I am Aditya! passionate about modern Technologies and writing Readable,Reusable and Maintanable code.Nowadays as a Full Stack Developer I am using MERN Stack for building Web Application.M-MongoDB , E-Express , R-React ,N-NodeJS. 
- [My Website](https://portfolio-website-lake-eta.vercel.app/)
+# Aditya Shekhar
 
-[![](https://visitcount.itsvg.in/api?id=codebudy5247&icon=0&color=0)](https://visitcount.itsvg.in)
+**Full Stack / AI Engineer** · India · Open to work
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=for-the-badge&logo=remix&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![PROMETHEUS](https://img.shields.io/badge/prometheus-E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white&color=%23E6522C) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![GIT](https://img.shields.io/badge/Git-fc6d26?style=for-the-badge&logo=git&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black)
-# 📊 GitHub Stats:
-<!-- ![](https://github-readme-stats.vercel.app/api?username=codebudy5247&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/> -->
-[![GitHub Streak](https://streak-stats.demolab.com/?user=codebudy5247)](https://git.io/streak-stats)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=codebudy5247&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I have been building web and mobile products since 2021, mostly with React, Next.js, Node.js and TypeScript. My recent work is LLM systems in Python and Node: agents that need approval before they act, pipelines with checked output, and evaluation of model responses.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=codebudy5247&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[LinkedIn](https://www.linkedin.com/in/aditya-shekhar-937974166) · [Email](mailto:a.shekhar5247@gmail.com)
 
-<!-- ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=codebudy5247&limit=5&theme=dark&combine_all_yearly_contributions=true) -->
+---
 
+## Selected projects
+
+### [macpulse](https://github.com/codebudy5247/macpulse)
+macOS monitoring with a terminal dashboard, a menu-bar app, threshold alerts and a voice-driven agent.
+
+- The agent's tools run on an MCP server over stdio. Actions that change the system need approval, sent over a Unix socket, and are declined if nobody answers.
+- Alerts fire only after a condition has held for a set time, then use hysteresis and a cooldown to avoid repeat notifications.
+- Wake-word detection runs on the device.
+
+`Node.js` `Swift` `Python` `MCP` `Claude API`
+
+### [content-studio](https://github.com/codebudy5247/content-studio)
+A research-to-post pipeline in which each post has to cite sources fetched during the run.
+
+- Each step is a separate model session with its own tool allowlist, JSON schema and cost limit.
+- The server checks citations. A post that cites an unknown source is rejected, and the error is fed back for one retry.
+- A backend semaphore caps concurrent sessions, and progress streams to the UI over SSE.
+
+`Python` `FastAPI` `React` `TypeScript` `Claude Agent SDK`
+
+### [ai-interview-coach](https://github.com/codebudy5247/ai-interview-coach)
+Records a spoken interview answer, transcribes it locally and returns structured feedback.
+
+- Azure OpenAI is the primary provider and Gemini the fallback. Retries follow the wait time the API asks for.
+- An evaluation script uses a model as judge to score feedback for accuracy, actionability and hallucination, with a 24-case dataset.
+- Transcription uses Whisper on the local machine.
+
+`Python` `FastAPI` `React` `Whisper` `Azure OpenAI` `Gemini`
+
+### [event-booking-api](https://github.com/codebudy5247/event-booking-api)
+A REST API for events and ticket booking, built to avoid overselling.
+
+- One atomic MongoDB update checks availability and reserves tickets. They are released if the booking then fails.
+- Notification jobs run in a separate BullMQ worker with exponential backoff and graceful shutdown. Email delivery is stubbed.
+
+`Node.js` `TypeScript` `Express` `MongoDB` `Redis` `BullMQ` `Docker`
+
+**Also:** [PROTO](https://github.com/codebudy5247/PROTO), a Next.js store with tRPC, Prisma and PostgreSQL. Razorpay payment signatures are verified on the server.
+
+## Client work
+
+- **[Rent My Ride](https://www.rentmyride.ae/):** luxury car rental marketplace in Dubai. React, Redux Toolkit, Tailwind CSS.
+- **[ebioro](https://ebioro.com/en/):** fiat and crypto wallets with international transfers. React, Ionic, NestJS, PostgreSQL.
+
+## Technical focus
+
+| Area | Tools |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, Tailwind CSS |
+| Backend | Node.js, Express, NestJS, FastAPI, REST, tRPC |
+| AI / LLM | Agents and tool use, MCP, structured output, evaluation, OpenAI, Claude, Gemini |
+| Data and messaging | PostgreSQL, MongoDB, Redis, Prisma, BullMQ |
+| Cloud and delivery | AWS, Docker, GitHub Actions |
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=codebudy5247&theme=github-dark-blue&hide_border=true">
+  <img alt="GitHub contribution summary for codebudy5247" src="https://streak-stats.demolab.com/?user=codebudy5247&hide_border=true">
+</picture>
